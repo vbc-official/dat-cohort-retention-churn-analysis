@@ -1,0 +1,17 @@
+{
+  "name": "dat-cohort-retention-churn-analysis",
+  "displayName": "Building Monthly and Weekly Cohort Retention and Churn Curves (Xây dựng biểu đồ giữ chân (Retention) và rời bỏ (Churn) theo Cohort)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/dat-cohort-retention-churn-analysis",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Building Monthly and Weekly Cohort Retention and Churn Curves | Xây dựng biểu đồ giữ chân (Retention) và rời bỏ (Churn) theo Cohort - Tạo ma trận giữ chân người dùng hoặc doanh thu",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply dat-cohort-retention-churn-analysis (Xây dựng biểu đồ giữ chân (Retention) và rời bỏ (Churn) theo Cohort) to my current task",
+    "Validate inputs and checklist for dat-cohort-retention-churn-analysis"
+  ]
+}
